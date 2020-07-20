@@ -73,7 +73,10 @@ Bitte den Code ganz oben bei euch auf die Seite einfügen, am besten direkt nach
                 <button class="header_button">Benutzer</button>
             </form>
         </div>
-
-        <button class="header_button">Logout</button>
+        <div class="dropdown">
+            <form action="/logout">
+                <button class="header_button">Logout</button>
+            </form>
+        </div>
     </div>
-</div>
+`</div>`
