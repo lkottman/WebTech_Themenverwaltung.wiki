@@ -17,7 +17,6 @@ Bei dem navigationBar.css müsst ihr noch den richtigen Pfad angeben
 Bitte den Code ganz oben bei euch auf die Seite einfügen, am besten direkt nach dem body-Tag
 
 
-
 <div id="UserMenu_All_Header">
 
     <div id="All_Header_left" class="All_Header_Boxes" style="float: left; margin-right: 5px">
@@ -30,14 +29,18 @@ Bitte den Code ganz oben bei euch auf die Seite einfügen, am besten direkt nach
         </a>
 
         <div class="dropdown" style="margin-left: 5px">
-            <button class="header_button">Meine Gruppe</button>
+            <form action="/myGroups">
+                <button class="header_button">Meine Gruppe</button>
+            </form>
             <div class="dropdown-content">
-                <a>Gruppe beitreten</a>
-                <a>Anforderungsdefinition</a>
+                <a href="/joinGroup">Gruppe beitreten</a>
+                <a href="/requirementsdefinition">Anforderungsdefinition</a>
             </div>
         </div>
 
-        <button class="header_button">Präsentation</button>
+        <form action="/presentation">
+            <button class="header_button">Präsentation</button>
+        </form>
     </div>
 
     <div id="All_Header_right" class="All_Header_Boxes" style="float: right">
@@ -55,13 +58,15 @@ Bitte den Code ganz oben bei euch auf die Seite einfügen, am besten direkt nach
             <a href="https://netcase.hs-osnabrueck.de">
                 <div class="outer-wrapper" style="float:left">
                     <div class="frame" style="height: 52px">
-                        <i id="netcaseIcon" class="fas fa-briefcase fa-lg" style="font-size: 25px"></i>
-                    </div>
+                            <i id="netcaseIcon" class="fas fa-briefcase fa-lg" style="font-size: 25px"></i>
+                        </div>
                 </div>
             </a>
         </div>
         <div class="dropdown">
-            <button class="header_button">Benutzer</button>
+            <form action="/userInfo">
+                <button class="header_button">Benutzer</button>
+            </form>
         </div>
 
         <button class="header_button">Logout</button>
